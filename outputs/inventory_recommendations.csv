@@ -1,0 +1,6 @@
+store_id,store_name,sku_id,product_name,category,avg_daily_demand,std_daily_demand,current_stock,lead_time_days,unit_cost,unit_price,lead_time_demand,safety_stock,reorder_point,optimal_order_quantity_eoq,inventory_status,recommended_reorder_units
+STR_103,Metro Mall Outlet,SKU_004,Smart Fitness Band,Electronics,18.163732394366196,6.6465003040379536,112,12,21.5,39.99,218.0,38,256,393,[REORDER] REORDER NOW (Order EOQ Units),393
+STR_103,Metro Mall Outlet,SKU_006,Women's Running Shoes,Apparel,15.119718309859154,3.946544067369178,132,8,42.0,79.99,121.0,19,140,257,[REORDER] REORDER NOW (Order EOQ Units),257
+STR_103,Metro Mall Outlet,SKU_005,Men's Classic Cotton T-Shirt,Apparel,38.46338028169014,10.051106913852168,382,7,6.5,13.49,269.2,44,314,1040,[OPTIMAL] OPTIMAL STOCK (Monitor Demand),0
+STR_103,Metro Mall Outlet,SKU_007,Herbal Vitamin C Serum 30ml,Personal Care,28.166197183098593,6.497085028532036,265,5,7.2,18.5,140.8,24,165,845,[OPTIMAL] OPTIMAL STOCK (Monitor Demand),0
+STR_103,Metro Mall Outlet,SKU_008,Hydrating Aloe Vera Gel 200ml,Personal Care,41.83098591549296,9.087547728031542,528,4,3.8,9.99,167.3,30,198,1418,[OVERSTOCK] OVERSTOCKED (Reduce Ordering / Run Promo),0
